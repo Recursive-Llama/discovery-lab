@@ -1,0 +1,13 @@
+[project]
+name = "discovery-lab-harness"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = ["numpy", "scipy", "scikit-learn", "optuna", "pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::UserWarning", "ignore::optuna.exceptions.ExperimentalWarning"]
